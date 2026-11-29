@@ -1,5 +1,5 @@
 # CodeAlpha_MyPortfolio
-# 🌸 Personal Portfolio Website
+# Personal Portfolio Website
 
 ### A Modern, Responsive and Attractive Personal Portfolio
 
