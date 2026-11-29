@@ -5,31 +5,6 @@
 
 Welcome to my Personal Portfolio Website! The portfolio is designed to introduce myself, showcase my educational background, highlight my technical skills, and present my projects in a simple, attractive, and professional way.
 
----
-
-## 📌 Table of Contents
-
-1. About the Project
-2. Project Objectives
-3. Features
-4. Technologies Used
-5. Website Sections
-6. Colour Theme
-7. Project Structure
-8. Installation and Setup
-9. How to Run the Project
-10. Responsive Design
-11. JavaScript Functionality
-12. Screenshots
-13. Future Enhancements
-14. Learning Outcomes
-15. Internship Information
-16. Author
-17. Acknowledgement
-18. License
-
----
-
 ## 📖 About the Project
 
 A personal portfolio website is an online platform that introduces an individual and showcases their skills, education, projects, and achievements.
