@@ -94,9 +94,6 @@ The following technologies are used to develop this project.
 | HTML5 | Website structure |
 | CSS3 | Website styling and layout |
 | JavaScript | Interactivity and animations |
-| Visual Studio Code | Code editor |
-| GitHub | Source code hosting |
-| GitHub Pages | Website deployment |
 
 ### HTML5
 HTML is used to create the basic structure of the website. It defines sections such as Home, About, Education, Skills, Projects, and Contact.
