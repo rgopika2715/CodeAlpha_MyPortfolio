@@ -1,9 +1,3 @@
-
-
-/* =================================
-   BABY PINK + BLUE PORTFOLIO THEME
-================================= */
-
 :root {
     --blue: #b9dcf5;
     --light-blue: #dceeff;
@@ -14,8 +8,6 @@
     --hot-pink: #ec78a5;
     --white: #ffffff;
 }
-
-/* GENERAL */
 
 * {
     margin: 0;
@@ -30,8 +22,6 @@ body {
     color: var(--navy);
     overflow-x: hidden;
 }
-
-/* NAVIGATION */
 
 header {
     background: rgba(24, 59, 99, 0.96);
@@ -87,8 +77,6 @@ header {
     font-size: 27px;
     cursor: pointer;
 }
-
-/* HOME SECTION */
 
 .home {
     min-height: 90vh;
@@ -148,8 +136,6 @@ header {
     gap: 15px;
 }
 
-/* BUTTONS */
-
 .btn {
     display: inline-block;
     padding: 13px 26px;
@@ -176,8 +162,6 @@ header {
     color: #183b63;
     box-shadow: none;
 }
-
-/* PROFILE */
 
 .home-image {
     position: relative;
@@ -210,8 +194,6 @@ header {
     box-shadow: 0 5px 15px rgba(24, 59, 99, 0.15);
 }
 
-/* COMMON SECTIONS */
-
 .section {
     padding: 85px 10%;
     text-align: center;
@@ -232,8 +214,6 @@ header {
     color: #355675;
     margin: -20px 0 35px;
 }
-
-/* ABOUT */
 
 .about-card {
     max-width: 850px;
@@ -284,8 +264,6 @@ header {
     color: #183b63;
 }
 
-/* EDUCATION */
-
 .education-card {
     max-width: 550px;
     margin: auto;
@@ -332,8 +310,6 @@ header {
     margin-top: 20px;
 }
 
-/* SKILLS */
-
 .skills-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -370,8 +346,6 @@ header {
     color: #355675;
     font-size: 14px;
 }
-
-/* PROJECTS */
 
 .projects-container {
     display: grid;
@@ -420,8 +394,6 @@ header {
     border-radius: 20px;
 }
 
-/* CONTACT */
-
 .contact-card {
     max-width: 650px;
     margin: auto;
@@ -449,8 +421,6 @@ header {
     margin-bottom: 28px;
 }
 
-/* FOOTER */
-
 footer {
     text-align: center;
     padding: 28px;
@@ -464,8 +434,6 @@ footer p:first-child {
     color: #ffc1d6;
     font-weight: 600;
 }
-
-/* ANIMATIONS */
 
 @keyframes floating {
     0%, 100% {
@@ -489,7 +457,6 @@ footer p:first-child {
     }
 }
 
-/* SCROLL REVEAL */
 
 .reveal {
     opacity: 0;
@@ -501,8 +468,6 @@ footer p:first-child {
     opacity: 1;
     transform: translateY(0);
 }
-
-/* MOBILE RESPONSIVE */
 
 @media (max-width: 850px) {
 
@@ -589,8 +554,6 @@ footer p:first-child {
         padding: 30px 20px;
     }
 }
-
-/* REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
