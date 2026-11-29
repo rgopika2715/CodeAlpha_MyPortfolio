@@ -1,5 +1,4 @@
 
-// MOBILE MENU
 
 const menuBtn = document.getElementById("menu-btn");
 const navLinks = document.getElementById("nav-links");
@@ -16,7 +15,7 @@ menuBtn.addEventListener("click", function () {
 
 });
 
-// CLOSE MENU AFTER CLICKING
+
 
 document.querySelectorAll(".nav-links a").forEach(function(link) {
 
@@ -33,7 +32,7 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
 });
 
 
-// TYPING ANIMATION
+
 
 const typingElement = document.getElementById("typing");
 
@@ -87,7 +86,7 @@ function typingAnimation() {
 typingAnimation();
 
 
-// SCROLL REVEAL ANIMATION
+
 
 const sections = document.querySelectorAll(".section");
 
