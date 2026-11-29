@@ -242,7 +242,7 @@ This project helped me understand how HTML, CSS, and JavaScript work together to
 
 ## 👩‍💻 Author
 
-**Name:** Gopika
+**Name:** Gopika R
 
 **Qualification:** B.Tech – Information Technology (IT)
 
