@@ -1,6 +1,5 @@
 # CodeAlpha_MyPortfolio
 # Personal Portfolio Website
-
 ### A Modern, Responsive and Attractive Personal Portfolio
 
 Welcome to my Personal Portfolio Website! The portfolio is designed to introduce myself, showcase my educational background, highlight my technical skills, and present my projects in a simple, attractive, and professional way.
